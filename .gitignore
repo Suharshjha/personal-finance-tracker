@@ -1,0 +1,30 @@
+# Build outputs
+**/target/
+**/dist/
+**/out/
+
+# Dependency directories
+**/node_modules/
+
+# Local configuration and files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# User uploads and data directories (sensitive)
+**/uploads/
+**/pgdata/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env variables / Local configs
+**/.env
+**/.env.*
+!**/.env.example
